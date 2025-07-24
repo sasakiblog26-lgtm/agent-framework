@@ -47,7 +47,7 @@ async def streaming_example() -> None:
     ) as agent:
         query = "What's the weather like in Portland?"
         print(f"User: {query}")
-        print("Assistant: ", end="", flush=True)
+        print("Agent: ", end="", flush=True)
         async for chunk in agent.run_stream(query):
             if chunk.text:
                 print(chunk.text, end="", flush=True)
@@ -55,7 +55,7 @@ async def streaming_example() -> None:
 
 
 async def main() -> None:
-    print("=== Basic Foundry Chat Client Example ===")
+    print("=== Basic Foundry Chat Client Agent Example ===")
 
     await non_streaming_example()
     await streaming_example()
