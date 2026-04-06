@@ -118,7 +118,7 @@ jobs:
         working-directory: ./python
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
@@ -171,7 +171,7 @@ jobs:
         working-directory: ./python
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
@@ -233,7 +233,7 @@ jobs:
         working-directory: ./python
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
@@ -308,7 +308,7 @@ jobs:
           kill -KILL -- "-$server_pid" 2>/dev/null || kill -KILL "$server_pid" 2>/dev/null || true
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
@@ -378,7 +378,7 @@ jobs:
         working-directory: ./python
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
@@ -433,7 +433,7 @@ jobs:
         working-directory: ./python
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
@@ -493,7 +493,7 @@ jobs:
         working-directory: ./python
       - name: Surface failing tests
         if: always()
-        uses: pmeier/pytest-results-action@v0.7.2
+        uses: pmeier/pytest-results-action@v0.8.0
         with:
           path: ./python/**.xml
           summary: true
